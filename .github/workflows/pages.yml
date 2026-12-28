@@ -33,6 +33,7 @@ jobs:
           cp \
             assets/images/_macro_integrifolia_crop.jpg \
             assets/images/katie_uckele.jpg \
+            assets/images/lucas_dixon.jpeg \
             assets/images/monarda-brevis-cartoon-crop.svg \
             assets/images/monarda-brevis-cartoon-favicon.svg \
             assets/images/monarda-color-map.jpg \
