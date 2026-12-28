@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="no-referrer">
+  <title>Oregon plant families quiz | McKenzie Lab</title>
+  <meta name="description" content="Compare photos of three Oregon plants and identify their shared family. Practice botanical terms or explore the family guide.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/monarda-brevis-cartoon-favicon.svg?v=7">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="plants.js"></script>
+  <script defer src="hints.js"></script>
+  <script defer src="notes.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="oregon.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header class="shell">
+  <div class="brand">Oregon plant families</div>
+  <nav aria-label="Main">
+    <button id="practice" aria-pressed="true">Practice</button>
+    <button id="guide" aria-pressed="false">Family guide</button>
+    <button id="progress" aria-pressed="false">Progress</button>
+    <button id="settings" aria-haspopup="dialog">Settings</button>
+  </nav>
+</header>
+<main class="shell">
+  <section id="quiz">
+    <div class="meter">
+      <strong id="number"></strong>
+      <div id="track" aria-hidden="true"></div>
+      <span id="score"></span>
+      <span id="streak"></span>
+    </div>
+    <div class="question">
+      <h1 id="prompt"></h1>
+      <span>Click a photo to enlarge.</span>
+    </div>
+    <div id="examples" class="photos"></div>
+    <div id="note"></div>
+    <div id="answers"></div>
+    <form id="typed" hidden>
+      <input id="guess" required aria-label="Your answer" autocomplete="off" autocorrect="off" spellcheck="false">
+      <button class="primary">Check answer</button>
+    </form>
+    <div id="action"><button id="reveal">I don’t know</button></div>
+    <div id="feedback" role="status"></div>
+  </section>
+  <section id="summary" hidden></section>
+  <section id="reference" hidden>
+    <h1>Family guide</h1>
+    <input type="search" id="search" placeholder="Search families, species or keywords" aria-label="Search families, species or keywords">
+    <p id="matches" role="status"></p>
+    <div id="families" class="list"></div>
+  </section>
+  <section id="report" hidden></section>
+  <footer>
+    <a href="../">← McKenzie Lab</a>
+    <button id="about">About &amp; photo credits</button>
+    <span id="save">Progress saved in this browser</span>
+  </footer>
+</main>
+<dialog id="dialog" aria-labelledby="title">
+  <div class="row"><h2 id="title"></h2><button id="close">Close</button></div>
+  <div id="content"></div>
+</dialog>
+</body>
+</html>

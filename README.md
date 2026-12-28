@@ -23,6 +23,7 @@ time the site is published.
 
 - Main page: `index.html`
 - People page: `people/index.html`
+- Oregon plant families quiz: `oregon-families/`
 - Shared styles: `styles.css`
 - Blog index: `blog/index.html`
 - First post: `blog/introducing-the-mckenzie-lab/index.html`
@@ -31,6 +32,13 @@ time the site is published.
 - Reusable horizontal logo: `brand/mckenzie-lab-logo.svg`
 
 The site uses `patrick.mckenzie@oregonstate.edu` as its contact address.
+
+### Oregon plant families quiz
+
+The quiz is a standalone copy of `../learning_apps/website/oregon-families/`.
+When updating it, keep the lab title, description, favicon and return link in
+`index.html`. Run `node ../../learning_apps/test.cjs` from `oregon-families/`
+to check the local copy.
 
 ### People photos and bios
 

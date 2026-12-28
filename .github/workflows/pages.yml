@@ -29,7 +29,7 @@ jobs:
         run: |
           mkdir -p _site/assets/images
           cp index.html styles.css script.js 404.html .nojekyll _site/
-          cp -R blog people inat-project research herbarium _site/
+          cp -R blog people inat-project research herbarium oregon-families _site/
           cp \
             assets/images/_macro_integrifolia_crop.jpg \
             assets/images/katie_uckele.jpg \
